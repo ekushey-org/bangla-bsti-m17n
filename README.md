@@ -41,7 +41,6 @@ Frequently used complex Bengali conjuncts can be triggered instantly without man
 * `AltGr + o` ➔ **ঙ্গ**
 * `AltGr + j` ➔ **ক্ষ**
 * `AltGr + v` ➔ **ব়্য**
-* `AltGr + b` ➔ **ঞ্চ**
 * `AltGr + n` ➔ **ষ্ণ**
 * `AltGr + m` ➔ **হ্ম**
 
