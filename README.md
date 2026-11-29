@@ -1,4 +1,4 @@
-# Jatiya (জাতীয়) m17n Input Method
+# Bangla Jatiya Keyboard Layout m17n Input Method
 
 > Bengali input method for Linux (IBus / Fcitx via `m17n-lib`) simulating the National Keyboard Standard (Revised) **BDS 1738:2018** (BSTI), adapted for standard logical Unicode typing.
 
